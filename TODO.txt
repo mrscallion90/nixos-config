@@ -1,0 +1,18 @@
+[ ] Audio for running commands periodically in systemd services, try to see if you can declare it as configFile instead
+[ ] audio.nix, it works (vibecoded) but either skill issue or code bad since u cant understand it (hunch says theres a simpler way)
+[ ] https://youtu.be/8gh4YXi_Cgk - Mass deploy NixOS (in case you need to learn it for work if they ask it, cuz u dont have homelabs rn, just use ur laptop so....)
+[ ] https://github.com/lewis6991/gitsigns.nvim # GitLens
+[ ] Night light for ./home-manager/window-manager/
+[ ] https://github.com/Ryoku-dev/Ryoku-on-NixOS/blob/main/docs/nixos.md#manual-flake-integration # bcs u want zzz subshell https://www.reddit.com/r/unixporn/comments/1yx3r8u/oc_zzz_subshell_for_ryoku/
+
+URGENT: clean ./DOCS.md and ./README.md
+
+
+Better Setup ig
+https://www.youtube.com/shorts/cyX8Imfb0Mg # Specializations in NixOS, branched settings into generation (can boot into from bootloader)
+https://youtu.be/WJZgzwB3ziE # NixOS for startups (in case u need it for the j*b)
+https://www.youtube.com/watch?v=buxopFR4VXQ
+https://www.youtube.com/watch?v=E3G2tl0GAb0
+https://youtu.be/ocgQldzWgO8
+https://youtu.be/kvprcW6QMIE
+https://youtu.be/nLwbNhSxLd4 # watch this one first, ngl u will click these links when ur THAT bored
