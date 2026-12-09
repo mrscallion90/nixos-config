@@ -14,11 +14,3 @@ prefix g : grep picker
 prefix f : file picker
 prefix o : Oil (file explorer)
 ```
-
-[sway] (prefix = super)
-```
-prefix enter   : terminal
-prefix d       : wofi
-prefix shift r : reload sway
-prefix shift e : quit sway
-```
