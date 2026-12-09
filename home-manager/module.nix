@@ -31,6 +31,7 @@ in
   users.users.user = {
     isNormalUser = true;
     description = "user";
+    initialPassword = "1234"; # build-vm purposes
     extraGroups = [ 
       "networkmanager" "video" "input" 
       "wheel" 
