@@ -25,16 +25,14 @@
       "ui.systemUsesDarkTheme" = 1;
     };
 
-    policies.ExtensionSettings = {
-      # Amoled Theme
-      "amoled-black@darkhoof" = { 
-        installation_mode = "force_installed";
-        install_url = "https://addons.mozilla.org/firefox/downloads/latest/amoled-black/latest.xpi";
-      };
-    };
-
+    # Addons/Themes I couldnt bother to write a nix package for to install 
+    # https://addons.mozilla.org/en-US/firefox/addon/amoled-black/
+    # https://addons.mozilla.org/en-US/firefox/addon/youtube-recommended-videos/
+    # https://addons.mozilla.org/en-US/firefox/addon/disable-ai/
+    
     globalExtensions = with pkgs.nur.repos.rycee.firefox-addons; [
       vimium-c
+      sponsorblock
       {
         package = ublock-origin;
         settings = {
