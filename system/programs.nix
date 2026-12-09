@@ -61,17 +61,4 @@ in
     bind-key m display-popup -E -w 90% -h 90% -d '#{pane_current_path}' 'ncmpcpp'
     '';
   };
-
-  programs.nix-ld.enable = true;
-  programs.nix-ld.libraries = with pkgs; [
-    # Add any missing dynamic libraries for unpackaged programs
-    # here, NOT in environment.systemPackages
-
-    # filmcraft & photocraft
-    libGL vulkan-loader # graphic libraries
-    libxcb libxkbcommon  # keyboard
-    libX11 libXcursor libXi libXrandr #xorg/x11
-    wayland  # wayland
-    alsa-lib  # audio
-  ];
 }
