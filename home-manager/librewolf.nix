@@ -1,25 +1,40 @@
-{ ... }:
+{ pkgs, ... }:
 {
   programs.librewolf = {
     enable = true;
-    # Enable WebGL, cookies and history
     settings = {
+      # Enable WebGL, cookies and history
       "webgl.disabled" = false;
       "privacy.resistFingerprinting" = false;
       "privacy.clearOnShutdown.history" = false;
       "privacy.clearOnShutdown.cookies" = false;
       "network.cookie.lifetimePolicy" = 0;
+
+      # Vertical sidebar
+      "sidebar.revamp" = true;
+      "sidebar.verticalTabs" = true;
+
+      # Use dark browser theme
+      "browser.theme.content-theme" = 0;
+      "browser.theme.toolbar-theme" = 0;
+
+      # Force dark mode for websites
+      "layout.css.prefers-color-scheme.content-override" = 0;
+
+      # Use dark mode for Firefox UI
+      "ui.systemUsesDarkTheme" = 1;
     };
 
     globalExtensions = with pkgs.nur.repos.rycee.firefox-addons; [
-    vimium-c
-    dark-reader
-    {
-      package = ublock-origin;
-      settings = {
-        private_browsing = true;
-      };
-    }
-  ]
+      vimium-c
+      darkreader
+      {
+        package = ublock-origin;
+        settings = {
+          private_browsing = true;
+        };
+      }
+    ];
+
   };
 }

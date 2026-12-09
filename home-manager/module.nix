@@ -1,7 +1,9 @@
 { config, pkgs, ... }:
 let
-  home-manager    = builtins.fetchTarball https://github.com/nix-community/home-manager/archive/release-26.05.tar.gz;
+  home-manager    = builtins.fetchTarball https://github.com/nix-community/home-manager/archive/release-26.11.tar.gz;
   unstableTarball = builtins.fetchTarball https://github.com/NixOS/nixpkgs/archive/nixos-unstable.tar.gz;
+  NUR = builtins.fetchTarball https://github.com/nix-community/NUR/archive/main.tar.gz;
+  plasma-manager = builtins.fetchTarball https://github.com/nix-community/plasma-manager/archive/trunk.tar.gz;
 in
 {
   imports =
@@ -17,6 +19,10 @@ in
     packageOverrides = pkgs: {
       unstable = import unstableTarball {
         config = config.nixpkgs.config;
+      };
+
+      nur = import NUR {
+        inherit pkgs;
       };
     };
   };
@@ -44,12 +50,17 @@ in
   home-manager.users.user = {
 
     imports = [
+      "${plasma-manager}/modules"
+
       ./packages.nix
       ./opencode.nix
       ./music-player-daemon.nix
       ./fish.nix
       ./git.nix
+      ./librewolf.nix
+      ./kitty.nix
 
+      ./plasma/module.nix
       ./neovim/module.nix
     ];
 
@@ -63,6 +74,6 @@ in
 
     # The state version is required and should stay at the version you
     # originally installed.
-    home.stateVersion = "26.05"; # DONT CHANGE
+    home.stateVersion = "26.11"; # DONT CHANGE
   };
 }

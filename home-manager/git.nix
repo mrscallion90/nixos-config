@@ -2,7 +2,7 @@
 {
   programs.git = {
     enable = true;
-    config = {
+    settings  = {
       user = {
         name  = "Naufal Razin";
         email = "naufalrazin.43@gmail.com";

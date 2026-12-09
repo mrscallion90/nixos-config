@@ -5,7 +5,6 @@
     viAlias = true;
     vimAlias = true;
 
-    initLua =  builtins.readFile("init.lua")
-
+    initLua =  builtins.readFile ./init.lua;
     };
 }

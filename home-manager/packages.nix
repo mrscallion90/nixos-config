@@ -6,7 +6,7 @@
     # unstable.pkg
 
     # Work/school
-    libreoffice-still
+    libreoffice-stable
     kdePackages.kolourpaint
 
     # Streaming/Recording
@@ -17,6 +17,7 @@
     mpv yt-dlp ffmpeg-full
     tree fzf wl-clipboard tldr
     zoxide bat fd ripgrep eza
+    fortune lolcat cowsay
     mpc # debug music player daemon
 
     # Helpful GUI

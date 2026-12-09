@@ -13,11 +13,11 @@
       bind alt-b 'nixos-rebuild-shortcut'
       bind alt-space '$EDITOR .'
 
-
-      # Helper
+      # QOL
       alias lg="lazygit"
       alias xo="xdg-open"
       alias cd="z"
+      alias v="nvim"
 
       # Aesthetics
       alias ls="eza --icons --git"

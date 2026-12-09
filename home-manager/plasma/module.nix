@@ -1,0 +1,76 @@
+
+{ pkgs, ... }:
+
+{
+  programs.plasma = {
+    enable = true;
+
+    hotkeys.commands."launch-kitty" = {
+      name = "Launch Kitty";
+      key = "Meta+Return";
+      command = "kitty";
+    };
+
+    # Appearance
+    workspace = {
+      lookAndFeel = "org.kde.breezedark.desktop";
+      theme = "breeze-dark";
+      colorScheme = "BreezeDark";
+
+      # Custom wallpaper
+      wallpaper = "/home/user/nixos-config/home-manager/plasma/wallpaper/saba.png";
+    };
+
+    # Top panel
+    panels = [
+      {
+        location = "top";
+        height = 40;
+
+        widgets = [
+          "org.kde.plasma.kickoff"
+          "org.kde.plasma.icontasks"
+          "org.kde.plasma.panelspacer"
+
+          {
+            systemTray.items = {
+              shown = [
+                "org.kde.plasma.battery"
+                "org.kde.plasma.volume"
+                "org.kde.plasma.networkmanagement"
+                "org.kde.plasma.bluetooth"
+              ];
+
+              hidden = [ ];
+
+              # Battery percentage
+              # configs.battery.showPercentage = true;
+            };
+          }
+
+          "org.kde.plasma.digitalclock"
+        ];
+      }
+    ];
+
+
+    # Power management
+    powerdevil = {
+      AC = {
+        # Never suspend while charging
+        autoSuspend.action = "nothing";
+      };
+
+      batteryLevels = {
+        # Low battery warning threshold
+        lowLevel = 30;
+
+        # Critical battery threshold
+        criticalLevel = 5;
+
+        criticalAction = "hibernate";
+      };
+    };
+  };
+}
+
