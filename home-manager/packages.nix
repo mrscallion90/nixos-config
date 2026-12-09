@@ -5,9 +5,6 @@
     # Packages in root enviroment already: helix, tmux
     # unstable.pkg
 
-    # Messaging
-    telegram-desktop discord #whatsapp can installed as webapp from brave
-
     # School
     wine #davinci look
     typst
