@@ -1,3 +1,4 @@
 [ ] Use flakes, dont depend on nix-channel
 [ ] Find simpler import-tree? I dont wanna include things hardcoded
-[ ] For running commands periodically in systemd services, try to see if you can declare it as configFile instead
+[ ] Audio for running commands periodically in systemd services, try to see if you can declare it as configFile instead
+[ ] AwesomeWM/Hyprland (Lua)? Try using quickshell themes
