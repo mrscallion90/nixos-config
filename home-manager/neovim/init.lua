@@ -110,9 +110,9 @@ end
 -- vim.cmd("colorscheme oxocarbon")
 -- vim.cmd("colorscheme industry")
 -- vim.cmd("colorscheme mfd-lumon") -- neon blue
--- vim.cmd("colorscheme mfd-stealth") -- eyestrain-friendly green
+vim.cmd("colorscheme mfd-stealth") -- eyestrain-friendly green
 -- vim.cmd("colorscheme mfd-blackout") -- pure black
-vim.cmd("colorscheme mfd-flir-fusion") -- lava
+-- vim.cmd("colorscheme mfd-flir-fusion") -- lava
 set_transparent()
 
 -- Status bar
