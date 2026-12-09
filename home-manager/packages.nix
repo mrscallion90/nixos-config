@@ -9,9 +9,6 @@
     libreoffice-still
     kdePackages.kolourpaint
 
-    # Internet
-    librewolf
-
     # Streaming/Recording
     obs-studio # Might have to create a module for this guy for settings tho
 
