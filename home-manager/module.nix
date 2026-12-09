@@ -50,7 +50,7 @@ in
       ./fish.nix
       ./git.nix
 
-      ./neovim/default.nix
+      ./neovim/module.nix
     ];
 
     home = {

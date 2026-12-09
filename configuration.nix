@@ -6,8 +6,8 @@
 {
   imports = [
     ./hardware.nix
-    ./system/default.nix
-    ./home-manager/default.nix
+    ./system/module.nix
+    ./home-manager/module.nix
   ];
 
   # ---------------------
