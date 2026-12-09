@@ -32,7 +32,7 @@
     ollama # Local AI/MCP stuff | qwen2.5:7b
     nodejs_22 pnpm # npx for deepseek-harness
     ungoogled-chromium
-    lazygit git
+    lazygit
 
     # Gaming
     lutris protonplus # sailing the seas

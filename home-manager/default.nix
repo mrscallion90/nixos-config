@@ -48,6 +48,7 @@ in
       ./opencode.nix
       ./music-player-daemon.nix
       ./fish.nix
+      ./git.nix
 
       ./neovim/default.nix
     ];
