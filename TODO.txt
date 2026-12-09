@@ -2,3 +2,4 @@
 [ ] Find simpler import-tree? I dont wanna include things hardcoded
 [ ] Audio for running commands periodically in systemd services, try to see if you can declare it as configFile instead
 [ ] AwesomeWM/Hyprland (Lua)? Try using quickshell themes
+[ ] Maybe Login VM Fix? https://wiki.nixos.org/wiki/NixOS:nixos-rebuild_build-vm#Still_can't_login_after_updating_configuration

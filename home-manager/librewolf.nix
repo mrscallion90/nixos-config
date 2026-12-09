@@ -29,6 +29,8 @@
     # https://addons.mozilla.org/en-US/firefox/addon/amoled-black/
     # https://addons.mozilla.org/en-US/firefox/addon/youtube-recommended-videos/
     # https://addons.mozilla.org/en-US/firefox/addon/disable-ai/
+
+    # One day stylus, CSS, remove rounded, all needs to be square :)
     
     globalExtensions = with pkgs.nur.repos.rycee.firefox-addons; [
       vimium-c
