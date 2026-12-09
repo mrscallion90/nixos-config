@@ -25,13 +25,34 @@
       "ui.systemUsesDarkTheme" = 1;
     };
 
+    policies.ExtensionSettings = {
+      # Amoled Theme
+      "amoled-black@darkhoof" = { 
+        installation_mode = "force_installed";
+        install_url = "https://addons.mozilla.org/firefox/downloads/latest/amoled-black/latest.xpi";
+      };
+    };
+
     globalExtensions = with pkgs.nur.repos.rycee.firefox-addons; [
       vimium-c
-      darkreader
       {
         package = ublock-origin;
         settings = {
           private_browsing = true;
+        };
+      }
+      {
+        package = darkreader;
+        settings = {
+          enabled = true;
+          detectDarkTheme = true;
+          theme = {
+            mode = 1;
+            brightness = 100;
+            contrast = 20;
+            sepia = 100;
+            grayscale = 90;
+          };
         };
       }
     ];
