@@ -22,6 +22,9 @@
     # Helpful GUI
     kdePackages.filelight
 
+    # heh ( ͡° ͜ʖ ͡°) 
+    proton-vpn
+
     # Password Manager
     bitwarden-desktop
 
