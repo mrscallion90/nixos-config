@@ -39,6 +39,9 @@
         widgets = [
           "org.kde.plasma.kickoff"
           "org.kde.plasma.icontasks"
+
+          "org.kde.plasma.panelspacer"
+          "org.kde.plasma.digitalclock"
           "org.kde.plasma.panelspacer"
 
           {
@@ -56,8 +59,6 @@
               # configs.battery.showPercentage = true;
             };
           }
-
-          "org.kde.plasma.digitalclock"
         ];
       }
     ];
