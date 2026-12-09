@@ -53,9 +53,9 @@ end,
 
 vim.api.nvim_create_user_command( 'Config',
   function()
-    vim.cmd.edit(vim.fn.fnameescape(vim.fn.stdpath('config')))
+    vim.cmd.edit(vim.fn.fnameescape("/home/user/nixos-config"))
   end,
-  { nargs = 0, desc = 'Open Neovim config directory' }
+  { nargs = 0, desc = 'Open NixOS config directory' }
 )
 
 -- Plugin load
