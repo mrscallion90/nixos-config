@@ -6,21 +6,8 @@
 {
   imports = [
     ./hardware.nix
-
-    ./modules/boot.nix
-    ./modules/networking.nix
-    ./modules/locale.nix
-    ./modules/security.nix
-    ./modules/nix.nix
-    ./modules/packages.nix
-    ./modules/programs.nix
-    ./modules/desktop.nix
-    ./modules/virtualisation.nix
-    ./modules/audio.nix
-    ./modules/services.nix
-    ./modules/fonts.nix
-
-    ./home-manager/init.nix
+    ./system/default.nix
+    ./home-manager/default.nix
   ];
 
   # ---------------------
