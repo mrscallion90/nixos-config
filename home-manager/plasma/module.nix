@@ -5,6 +5,15 @@
   programs.plasma = {
     enable = true;
 
+
+  kwin.nightLight = {
+      enable = true;
+      mode = "constant";
+      temperature = {
+        night = 4400;
+      };
+  };
+
     hotkeys.commands."launch-kitty" = {
       name = "Launch Kitty";
       key = "Meta+Return";
