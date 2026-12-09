@@ -25,12 +25,14 @@ in
   users.users.user = {
     isNormalUser = true;
     description = "user";
-    extraGroups = [ "networkmanager" "wheel" "docker" "video" "input" ];
+    extraGroups = [ 
+      "networkmanager" "video" "input" 
+      "wheel" 
+      "docker" "vboxusers"
+      ];
     shell = pkgs.fish;
   };
 
-  #Virtualbox
-  users.extraGroups.vboxusers.members = [ "user" ];
 
   # For the fish shell :)
   programs.fish.enable = true;
@@ -43,11 +45,11 @@ in
 
     imports = [
       ./packages.nix
-      ./fish.nix
-      ./neovim.nix
-      ./sway.nix
       ./opencode.nix
       ./music-player-daemon.nix
+      ./fish.nix
+
+      ./neovim/default.nix
     ];
 
     home = {
