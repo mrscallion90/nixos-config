@@ -5,22 +5,12 @@
     # Packages in root enviroment already: helix, tmux
     # unstable.pkg
 
-    # School
-    wine #davinci look
-    typst
-
-    #iot
-    cisco-packet-tracer_9
-
-    #fyp
-    blender godot_4_7 # u just change godot version manually
-
-    # Work
+    # Work/school
     libreoffice-still
     kdePackages.kolourpaint
 
     # Internet
-    librewolf brave
+    librewolf
 
     # Streaming/Recording
     obs-studio # Might have to create a module for this guy for settings tho
@@ -31,13 +21,6 @@
     tree fzf wl-clipboard tldr
     zoxide bat fd ripgrep eza
     mpc # debug music player daemon
-
-    # Sway / Wayland
-    swaybg # wallpaper
-    brightnessctl # backlight keybinds
-    grim slurp # screenshot
-    libnotify # notify-send
-    pywal # colorscheme from wallpaper (wal)
 
     # Helpful GUI
     kdePackages.filelight
@@ -50,17 +33,9 @@
     nodejs_22 pnpm # npx for deepseek-harness
     ungoogled-chromium
     lazygit git
-    nim nimble # dnd-nim
-    # Neovim LSP
-    superhtml pyright nimlangserver
-    tinymist # typst
-
-    # Cool magic system stuff
-    lean4
 
     # Gaming
-    lutris protonplus
-    rpcs3
-    # we use flatpak for steam instead
+    lutris protonplus # sailing the seas
+    steam 
   ];
 }
