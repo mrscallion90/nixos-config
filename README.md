@@ -9,7 +9,7 @@ nixos-rebuild --upgrade switch -I ./nixos-config/configuration.nix
 Afterwards, to edit and rebuild just (run "type" for these aliases if needed)
 ``` sh
 nixos-config # edit nixos-config
-nixos-rebuild-shortcut # "--upgrade" to update packages
+nixos-rebuild-shortcut # "--upgrade" to update packages, "build-vm" to run it in virtual machine
 ```
 
 Dont forget to commit and push :)

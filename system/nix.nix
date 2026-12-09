@@ -15,4 +15,10 @@
     dates = "weekly"; # Runs every week
     options = "--delete-older-than 14d"; # Deletes generations older than 14 days
   };
+
+  # Prequisite for "nixos-rebuild build-vm"
+  users.users.nixosvmtest.isNormalUser = true;
+  users.users.nixosvmtest.initialPassword = "test";
+  users.groups.nixosvmtest = {};
+  users.users.nixosvmtest.group = "nixosvmtest";
 }
