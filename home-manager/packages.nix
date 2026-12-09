@@ -37,5 +37,6 @@
     # Gaming
     lutris protonplus # sailing the seas
     steam 
+    prismlauncher # minecraft
   ];
 }
