@@ -7,9 +7,7 @@
     # Internet download
     wget links2
     # Debugging
-    helix busybox toybox
-    # Pretty for nix output log
-    nix-output-monitor
+    helix
     # Required by services
     # Service: Configure Microphone
     alsa-utils pulseaudio
