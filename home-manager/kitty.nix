@@ -11,8 +11,8 @@
     # themeFile = "Monalisa";
 
     settings = {
-      # font_family = "Iosevka Nerd Font Mono";
-      font_family = "DepartureMono Nerd Font Mono";
+      font_family = "Iosevka Nerd Font Mono";
+      # font_family = "DepartureMono Nerd Font Mono";
       font_size = 12;
 
       dynamic_background_opacity = true;
