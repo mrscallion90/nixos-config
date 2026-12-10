@@ -14,3 +14,17 @@ prefix g : grep picker
 prefix f : file picker
 prefix o : Oil (file explorer)
 ```
+
+[ncmpcpp] (in tmux, ctrl+b m) [run "mpc update" to update new music in ~/Music/]
+```
+y  # toggle Single mode (only plays current song)
+r  # toggle Repeat mode (restarts after song ends)
+
+Press both y and r to loop one song.
+Note: r alone usually loops the whole playlist.
+
+z  # toggle random/shuffle playback on/off
+Z  # physically shuffle the current playlist order (default key)
+>  # next track
+<  # previous track
+```
