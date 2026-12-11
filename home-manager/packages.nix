@@ -20,8 +20,12 @@
     fortune lolcat cowsay # funsies
     mpc # debug music player daemon
 
-    # Helpful GUI
-    kdePackages.filelight
+    # I want mommy, I want milk, I want to be held, I want to be comforted, and if you do not do all these things immediately, I’ll ruin your life.
+    mommy
+
+    # Helpful KDE stuff
+    kdePackages.filelight # to see if nixos is bloated or my /home/ dir
+    kdePackages.kclock # alarms bcs i am a very important and busy boy
 
     # heh ( ͡° ͜ʖ ͡°) 
     proton-vpn
