@@ -35,6 +35,20 @@
         mpv --shuffle --loop-playlist $(realpath $HOME/Music/* | fzf --prompt "Music Folder: ")
       end
 
+      function fish_prompt -d "Write out the prompt"
+          set_color $fish_color_cwd
+          printf '%s' (prompt_pwd)
+          set_color normal
+          printf ' > '
+      end
+
+      # yes (the mommy wont read the env for this so whatever, hope an update will fix this)
+      set -x MOMMY_SWEETIE "sugarbun/honeypie/babyboy/sweetie/#user"
+      set -x MOMMY_FORBIDDEN_WORDS "user"
+      function fish_right_prompt
+          mommy -1 -s $status
+      end
+
       # Autostart tmux
       if status is-interactive
           and not set -q TMUX
@@ -48,24 +62,7 @@
 
       # End of file init
       zoxide init fish | source
-      starship init fish | source
       fortune | cowsay | lolcat
     '';
-  };
-
-
-  programs.starship = {
-    enable = true;
-    presets = [ "bracketed-segments" ];
-    settings = {
-      add_newline = true;
-      command_timeout = 1300;
-      scan_timeout = 50;
-      # format = "$all$nix_shell$nodejs$lua$golang$rust$php$git_branch$git_commit$git_state$git_status$dotnet$docker_context\n$username$hostname$directory";
-      character = {
-        success_symbol = "[](bold green) ";
-        error_symbol = "[✗](bold red) ";
-      };
-    };
   };
 }
