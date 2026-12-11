@@ -6,3 +6,4 @@
 [ ] audio.nix, it works (vibecoded) but either skill issue or code bad since u cant understand it (hunch says theres a simpler way)
 [ ] C Header Files cant be read by clangd (Assumed and bcs of mason's clangd), so use nixos's clangd?
 [ ] https://github.com/xddxdd/nix-cachyos-kernel
+[ ] https://youtube.com/shorts/cP_zkR1aldE # Prettier nix commands
