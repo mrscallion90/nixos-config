@@ -33,6 +33,15 @@ in
   programs.tmux = {
     enable = true;
     extraConfig = ''
+    set -g @tmux_power_left_a  ' #S'
+    set -g @tmux_power_left_b  ' ' 
+    set -g @tmux_power_left_c  ' '
+    set -g @tmux_power_left_d  ' '
+    set -g @tmux_power_right_w ' '
+    set -g @tmux_power_right_x ' '
+    set -g @tmux_power_right_y ' '
+    set -g @tmux_power_right_z ' '
+
     # set -g @tmux_power_theme 'snow'
     set -g @tmux_power_theme 'moon'
 
