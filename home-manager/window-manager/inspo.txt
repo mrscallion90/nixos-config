@@ -1,0 +1,18 @@
+https://old.reddit.com/r/unixporn/comments/1yhr9p4/niri_clean_monochrome_rice/
+i kinda want this same monochrom like i did with my KDE
+kinda boring albeit
+at the same time, i dont want it to be distracting
+
+WM: Niri
+Distro: Arch Linux
+Colours: Custom monochrome palette (black, dark grey, white)
+Topbar: Waybar
+Notifications: SwayNC
+Launcher: Vicinae
+Lock screen: Customized Swaylock
+Terminal: Kitty
+
+https://old.reddit.com/r/unixporn/comments/1yhbodb/niri_herpes_simplex/
+I like this since its focused on work
+you dont really need which number ur on wm, since 1 is for terminal, 2 is for browser, others are random
+i rather have a shell script that grabs all the info i need
