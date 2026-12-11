@@ -20,6 +20,10 @@
     fortune lolcat cowsay # funsies
     mpc # debug music player daemon
 
+    # Nix
+    dix # diff for nix
+    rom # output monitor
+
     # I want mommy, I want milk, I want to be held, I want to be comforted, and if you do not do all these things immediately, I’ll ruin your life.
     mommy
 
