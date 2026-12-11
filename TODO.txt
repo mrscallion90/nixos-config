@@ -5,3 +5,4 @@
 [ ] Maybe Login VM Fix? https://wiki.nixos.org/wiki/NixOS:nixos-rebuild_build-vm#Still_can't_login_after_updating_configuration
 [ ] audio.nix, it works (vibecoded) but either skill issue or code bad since u cant understand it (hunch says theres a simpler way)
 [ ] C Header Files cant be read by clangd (Assumed and bcs of mason's clangd), so use nixos's clangd?
+[ ] https://github.com/xddxdd/nix-cachyos-kernel
