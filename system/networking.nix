@@ -1,6 +1,6 @@
 { ... }:
 {
-  networking.hostName = "LAPTOP-7JHF90"; # Define your hostname.
+  networking.hostName = "the-greatest-larp-machine-known-to-man"; # Define your hostname.
 
   # Enable networking
   networking.networkmanager = {
