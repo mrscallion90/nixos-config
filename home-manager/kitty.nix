@@ -7,8 +7,13 @@
     # themeFile = "Flatland";
     # themeFile = "Floraverse";
     # themeFile = "Glacier";
-    themeFile = "LiquidCarbonTransparentInverse";
+    # themeFile = "LiquidCarbonTransparent"; # Pure black, hell yea
     # themeFile = "Monalisa";
+    # themeFile = "Borland"; # Temple OS-ish
+    # themeFile = "Cobalt_Neon"; # Green
+    themeFile = "Cyberpunk-Neon"; # Ghostty-ish
+    # themeFile = "Dark_Pastel"; # Contrast, black and white :)
+    # themeFile = "Constant_Perceptual_Luminosity_dark";
 
     settings = {
       font_family = "Iosevka Nerd Font Mono";

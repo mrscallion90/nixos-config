@@ -70,6 +70,7 @@ vim.pack.add(
   {src="https://github.com/vague2k/vague.nvim"},
   {src="https://github.com/nyoom-engineering/oxocarbon.nvim"},
   {src="https://github.com/kungfusheep/mfd.nvim"}, -- Monochrome theme
+  {src="https://github.com/bjarneo/pixel.nvim"}, -- Monochrome theme
 
   -- Fancy Text Editing & Navigation
   {src="https://github.com/smoka7/hop.nvim"}, -- Press two characters first of a word to jump to
@@ -110,9 +111,11 @@ end
 -- vim.cmd("colorscheme oxocarbon")
 -- vim.cmd("colorscheme industry")
 -- vim.cmd("colorscheme mfd-lumon") -- neon blue
-vim.cmd("colorscheme mfd-stealth") -- eyestrain-friendly green
+-- vim.cmd("colorscheme mfd-stealth") -- eyestrain-friendly green
 -- vim.cmd("colorscheme mfd-blackout") -- pure black
 -- vim.cmd("colorscheme mfd-flir-fusion") -- lava
+vim.cmd("colorscheme pixel") -- pixel, adapts to terminal theme
+
 set_transparent()
 
 -- Status bar
