@@ -5,7 +5,6 @@
   programs.plasma = {
     enable = true;
 
-
   kwin.nightLight = {
       enable = true;
       mode = "constant";
