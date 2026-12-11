@@ -48,6 +48,7 @@
       function fish_right_prompt
           mommy -1 -s $status
       end
+      alias mommy-toggle="mommy -t" # bcs u need to present to class and share ur screen lmao
 
       # Autostart tmux
       if status is-interactive
