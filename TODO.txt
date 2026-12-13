@@ -3,6 +3,7 @@
 [ ] audio.nix, it works (vibecoded) but either skill issue or code bad since u cant understand it (hunch says theres a simpler way)
 [ ] C Header Files cant be read by clangd (Assumed and bcs of mason's clangd), so use nixos's clangd?
 [ ] https://github.com/xddxdd/nix-cachyos-kernel
+[ ] DNS Adblocking - supposedly u can a DNS server locally and point NetworkManager to it on the same laptop, but I tried doing it AdGuard but it didnt work so uhh
 
 Better Setup ig
 Flake? Import-tree?
