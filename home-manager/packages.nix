@@ -38,6 +38,7 @@
     bitwarden-desktop
 
     # Development
+    clang-tools gcc # C & clangd
     ollama # Local AI/MCP stuff | qwen2.5:7b
     nodejs_22 pnpm # npx for deepseek-harness
     ungoogled-chromium
