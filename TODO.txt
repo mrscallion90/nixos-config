@@ -1,9 +1,12 @@
-[ ] Use flakes, dont depend on nix-channel
-[ ] Find simpler import-tree? I dont wanna include things hardcoded
 [ ] Audio for running commands periodically in systemd services, try to see if you can declare it as configFile instead
-[ ] AwesomeWM/Hyprland (Lua)? Try using quickshell themes
 [ ] Maybe Login VM Fix? https://wiki.nixos.org/wiki/NixOS:nixos-rebuild_build-vm#Still_can't_login_after_updating_configuration
 [ ] audio.nix, it works (vibecoded) but either skill issue or code bad since u cant understand it (hunch says theres a simpler way)
 [ ] C Header Files cant be read by clangd (Assumed and bcs of mason's clangd), so use nixos's clangd?
 [ ] https://github.com/xddxdd/nix-cachyos-kernel
-[ ] https://youtube.com/shorts/cP_zkR1aldE # Prettier nix commands
+
+Better Setup ig
+Flake? Import-tree?
+https://www.youtube.com/watch?v=buxopFR4VXQ
+https://www.youtube.com/watch?v=E3G2tl0GAb0
+https://youtu.be/ocgQldzWgO8
+https://youtu.be/kvprcW6QMIE
