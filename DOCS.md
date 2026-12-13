@@ -2,6 +2,7 @@
 
 [tmux] (prefix = ctrl b)
 ```
+prefix f : fzf for sessions # press enter for "empty search bar" if u dont know what to search
 prefix t : terminal
 prefix g : lazygit
 prefix m : ncmpcpp (mpd client;music player)
