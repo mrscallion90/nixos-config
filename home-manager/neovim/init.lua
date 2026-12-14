@@ -164,6 +164,7 @@ vim.lsp.enable(
 {
   "superhtml", -- HTML
   "phpantom_lsp", -- PHP
+  "laravel_lsp", -- Laravel LSP, prolly works fine alongside phpantom_lsp
   "ruff", -- Python
   "clangd", -- C & C++
   "nil", -- Nix
