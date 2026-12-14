@@ -114,7 +114,8 @@ end
 -- vim.cmd("colorscheme mfd-stealth") -- eyestrain-friendly green
 -- vim.cmd("colorscheme mfd-blackout") -- pure black
 -- vim.cmd("colorscheme mfd-flir-fusion") -- lava
-vim.cmd("colorscheme pixel") -- pixel, adapts to terminal theme
+-- vim.cmd("colorscheme pixel") -- pixel, adapts to terminal theme
+vim.cmd("colorscheme retrobox") -- readability
 
 set_transparent()
 
