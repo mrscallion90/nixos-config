@@ -1,4 +1,4 @@
-{ ... }:
+{ pkgs, ... }:
 {
   # Nix-command & flakes is still in beta despite widely used so uhh..
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
@@ -21,4 +21,12 @@
   users.users.nixosvmtest.initialPassword = "test";
   users.groups.nixosvmtest = {};
   users.users.nixosvmtest.group = "nixosvmtest";
+
+
+  programs.nix-ld = {
+    enable = true;
+    libraries = with pkgs; [
+      glibc gcc.cc.lib # bcs laravel installer scripts's binaries need it, zoo wee mama, means dynamically linked malicious binaries can run on this
+    ];
+  };
 }
