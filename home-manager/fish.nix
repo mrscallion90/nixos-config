@@ -24,6 +24,8 @@
       alias la="eza --icons --git -a"
       alias ll="eza --icons --git -l"
 
+      fish_add_path --path "/home/user/.config/herd-lite/bin"
+
       function music-dl -a ytlink
         set --local WORK_DIR $(pwd)
         cd $(realpath $HOME/Music/* | fzf --prompt "Music Folder to download to:  ")
