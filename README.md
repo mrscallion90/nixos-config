@@ -1,5 +1,8 @@
 Setup (assumes from base of graphical install of plasma)
+
 [INFO] This just serves to just get started and install this config
+
+And you also need to replace hardware-configuration.nix with the new one
 
 ``` sh
 git clone https://github.com/mrscallion90/nixos-config . # in home folder or root
