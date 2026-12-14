@@ -8,7 +8,7 @@
         email = "naufalrazin.43@gmail.com";
       };
       init.defaultBranch = "main";
-      pull.rebase="false";
+      pull.rebase="true";
     };
   };
 }
