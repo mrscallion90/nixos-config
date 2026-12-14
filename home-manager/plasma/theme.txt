@@ -1,3 +1,8 @@
 Yet Another Monochrome Icon
 Colorscheme of Pure Black Breeze
 Plasma Font, Departure Mono Nerd Font
+
+Tried putting these as declarative
+it needed install scripts and load plex websites/github
+as opposed from kde store app interface
+didnt want to deal with that

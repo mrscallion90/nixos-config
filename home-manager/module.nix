@@ -21,6 +21,7 @@ in
         config = config.nixpkgs.config;
       };
 
+      # librewolf.nix where it's used
       nur = import NUR {
         inherit pkgs;
       };
