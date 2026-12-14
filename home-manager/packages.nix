@@ -46,6 +46,10 @@
     lazygit
     rustc cargo clippy
 
+    # fyp
+    # php84Packages.composer php84
+    # laravel # fyp :)
+
     # Gaming
     lutris protonplus # sailing the seas
     steam 
