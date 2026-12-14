@@ -8,6 +8,7 @@
     # Work/school
     libreoffice-stable
     kdePackages.kolourpaint
+    typst # resume
 
     # Streaming/Recording
     obs-studio # Might have to create a module for this guy for settings tho
