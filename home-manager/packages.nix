@@ -46,9 +46,10 @@
     lazygit
     rustc cargo clippy
 
-    # fyp
+    # fyp, dont use nixpkgs bcs outdated, use this --> https://laravel.com/php/docs/installation#installing-php
     # php84Packages.composer php84
-    # laravel # fyp :)
+    # laravel
+
 
     # Gaming
     lutris protonplus # sailing the seas
