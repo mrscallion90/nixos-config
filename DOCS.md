@@ -14,7 +14,7 @@ prefix w : jump to a word
 prefix g : grep picker
 prefix f : file picker
 prefix d : diagnostic
-prefix o : Oil (file explorer)
+prefix i : Oil (file explorer)
 prefix k : hover documentation
 prefix r : rename symbol using LSP
 prefix a : code action using LSP

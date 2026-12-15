@@ -11,4 +11,4 @@ require("oil").setup()
 
 -- Plugin Setup
 local map = vim.keymap.set
-map('n', '<leader>o', ':Oil<CR>')
+map('n', '<leader>i', ':Oil<CR>')
