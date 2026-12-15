@@ -64,6 +64,7 @@ in
 
       ./plasma/module.nix
       ./neovim/module.nix
+      ./window-manager/module.nix
     ];
 
     home = {

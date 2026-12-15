@@ -9,4 +9,6 @@
     keepEnv = true;
     persist = true;  # Optional, don't ask for the password for some time, after a successful authentication
   }];
+
+  security.pam.services.swaylock = {}; # swaylock lmao needs this
 }

@@ -62,4 +62,6 @@ in
     bind-key m display-popup -E -w 90% -h 90% -d '#{pane_current_path}' 'ncmpcpp'
     '';
   };
+
+    programs.niri.enable = true; # bcs home manager cannot have it ig, i dunno
 }

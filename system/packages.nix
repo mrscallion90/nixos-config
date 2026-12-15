@@ -11,5 +11,7 @@
     # Required by services
     # Service: Configure Microphone
     alsa-utils pulseaudio
+
+    xwayland-satellite # to run xwayland like steam on niri
   ];
 }

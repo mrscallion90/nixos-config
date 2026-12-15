@@ -1,11 +1,16 @@
-{ ... }:
+{ pkgs, ... }:
 {
   imports = [
-    ./inspo.txt
+    ./window-manager.nix
     ./launcher.nix
+    ./status-bar.nix
+
     ./lockscreen.nix
     ./notification.nix
-    ./status-bar.nix
-    ./window-manager.nix
+    # ./night-light.nix
+  ];
+
+  home.packages = with pkgs; [
+    swaybg # wallpaper
   ];
 }

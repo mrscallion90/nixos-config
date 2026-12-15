@@ -50,6 +50,8 @@
     # php84Packages.composer php84
     # laravel
 
+    alacritty # fallback terminal for niri
+
 
     # Gaming
     lutris protonplus # sailing the seas
