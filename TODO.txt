@@ -5,7 +5,7 @@
 [ ] https://github.com/xddxdd/nix-cachyos-kernel
 [ ] DNS Adblocking - supposedly u can a DNS server locally and point NetworkManager to it on the same laptop, but I tried doing it AdGuard but it didnt work so uhh
 [ ] use disko.nix (so hardware-configuration.nix isnt really needed)
-[ ] setup so theres multiple hosts/ (see dumh00man's video), in case in future where u have multiple machines, but ur just a college student rn so... (u only have a laptop lol)
+[ ] setup so theres multiple hosts/ (see adumh00man's video), in case in future where u have multiple machines, but ur just a college student rn so... (u only have a laptop lol)
 
 Better Setup ig
 Flake? Import-tree?
@@ -13,3 +13,4 @@ https://www.youtube.com/watch?v=buxopFR4VXQ
 https://www.youtube.com/watch?v=E3G2tl0GAb0
 https://youtu.be/ocgQldzWgO8
 https://youtu.be/kvprcW6QMIE
+https://youtu.be/nLwbNhSxLd4 # watch this one first, ngl u will click these links when ur THAT bored
