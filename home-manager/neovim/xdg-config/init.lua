@@ -1,0 +1,12 @@
+require("option")
+require("keybind")
+require("cmd")
+require("theme")
+require("lsp")
+
+require("plugin.hop")
+require("plugin.mini")
+require("plugin.multicursor-nvim")
+require("plugin.oil")
+require("plugin.render-markdown")
+require("plugin.telescope")
