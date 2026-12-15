@@ -5,6 +5,7 @@
 [ ] DNS Adblocking - supposedly u can a DNS server locally and point NetworkManager to it on the same laptop, but I tried doing it AdGuard but it didnt work so uhh
 [ ] use disko.nix (so hardware-configuration.nix isnt really needed)
 [ ] setup so theres multiple hosts/ (see adumh00man's video), in case in future where u have multiple machines, but ur just a college student rn so... (u only have a laptop lol)
+[ ] https://youtu.be/8gh4YXi_Cgk - Mass deploy NixOS (in case you need to learn it for work if they ask it, cuz u dont have homelabs rn, just use ur laptop so....)
 
 Better Setup ig
 Flake? Import-tree?
