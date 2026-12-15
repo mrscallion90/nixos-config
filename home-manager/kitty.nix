@@ -21,7 +21,7 @@
       font_size = 12;
 
       dynamic_background_opacity = true;
-      background_opacity = "0.95";
+      background_opacity = "0.85";
 
       confirm_os_window_close = 0;
       enable_audio_bell = false;
