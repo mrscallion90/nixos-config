@@ -6,6 +6,7 @@
 [ ] use disko.nix (so hardware-configuration.nix isnt really needed)
 [ ] setup so theres multiple hosts/ (see adumh00man's video), in case in future where u have multiple machines, but ur just a college student rn so... (u only have a laptop lol)
 [ ] https://youtu.be/8gh4YXi_Cgk - Mass deploy NixOS (in case you need to learn it for work if they ask it, cuz u dont have homelabs rn, just use ur laptop so....)
+[ ] https://github.com/lewis6991/gitsigns.nvim # GitLens
 
 Better Setup ig
 Flake? Import-tree?
