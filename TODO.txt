@@ -4,6 +4,8 @@
 [ ] C Header Files cant be read by clangd (Assumed and bcs of mason's clangd), so use nixos's clangd?
 [ ] https://github.com/xddxdd/nix-cachyos-kernel
 [ ] DNS Adblocking - supposedly u can a DNS server locally and point NetworkManager to it on the same laptop, but I tried doing it AdGuard but it didnt work so uhh
+[ ] use disko.nix (so hardware-configuration.nix isnt really needed)
+[ ] setup so theres multiple hosts/ (see dumh00man's video), in case in future where u have multiple machines, but ur just a college student rn so... (u only have a laptop lol)
 
 Better Setup ig
 Flake? Import-tree?
