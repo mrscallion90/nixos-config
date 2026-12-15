@@ -10,7 +10,7 @@
         "tray"
         "network"
         "bluetooth"
-        "pulseaudio"
+        "pipewire"
         "battery"
         "custom/notification"
       ];
@@ -53,6 +53,15 @@
           default = [ "" "" "" ];
         };
       };
+
+      pipewire = {
+        format = "{icon}";
+        format-muted = "";
+        format-icons = {
+          default = [ "" "" "" ];
+        };
+      };
+
 
       "custom/notification" = {
         "tooltip" = false;
