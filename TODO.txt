@@ -10,6 +10,7 @@
 Better Setup ig
 Flake? Import-tree?
 https://www.youtube.com/shorts/cyX8Imfb0Mg # Specializations in NixOS, branched settings into generation (can boot into from bootloader)
+https://youtu.be/WJZgzwB3ziE # NixOS for startups (in case u need it for the j*b)
 https://www.youtube.com/watch?v=buxopFR4VXQ
 https://www.youtube.com/watch?v=E3G2tl0GAb0
 https://youtu.be/ocgQldzWgO8
