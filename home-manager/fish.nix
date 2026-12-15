@@ -45,8 +45,8 @@
       end
 
       # yes (the mommy wont read the env for this so whatever, hope an update will fix this)
-      set -x MOMMY_SWEETIE "sugarbun/honeypie/babyboy/sweetie/#user"
-      set -x MOMMY_FORBIDDEN_WORDS "user"
+      set -x -g MOMMY_SWEETIE "sugarbun/honeypie/babyboy/sweetie/#user"
+      set -x -g MOMMY_FORBIDDEN_WORDS "user"
       function fish_right_prompt
           mommy -1 -s $status
       end
