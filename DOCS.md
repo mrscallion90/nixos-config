@@ -18,6 +18,7 @@ prefix o : Oil (file explorer)
 prefix k : hover documentation
 prefix r : rename symbol using LSP
 prefix a : code action using LSP
+prefix t : see TODOs (and others... folke/todo-comment)
 g r      : find references
 g d      : goto definition
 C        : add cursor below
