@@ -44,7 +44,8 @@
     nodejs_22 pnpm # npx for deepseek-harness
     ungoogled-chromium
     lazygit
-    rustc cargo clippy
+    rustup
+    asm-lsp # FASM, Assembly
 
     # fyp, dont use nixpkgs bcs outdated, use this --> https://laravel.com/php/docs/installation#installing-php
     # php84Packages.composer php84
