@@ -19,7 +19,7 @@ vim.lsp.enable(
   "ruff", -- Python
   "clangd", -- C & C++
   "nil", -- Nix
-  "asm-lsp", -- Assembly, FASM
+  "asm_lsp", -- Assembly, FASM
   -- "fish-lsp", -- Fish Shell
   -- "nimlangserver", -- Nim
   -- "tinymist", -- Typst
