@@ -1,4 +1,4 @@
--- Supposedly for note-taking but whatever ig
+-- Any plugins your FYP need
 
 -- Plugin load
 vim.pack.add(
@@ -6,13 +6,14 @@ vim.pack.add(
   -- Markdown
   {src='https://github.com/nvim-treesitter/nvim-treesitter'}, -- Depedency for render-markdown
   {src='https://github.com/MeanderingProgrammer/render-markdown.nvim'},
-  {src="https://github.com/xheisenbugx/org.nvim"}, -- Emacs Org Mode
+
+  {src='https://github.com/folke/todo-comments.nvim'},
 }
 )
 
 require('render-markdown').setup()
-require("org").setup({
-  org_directory = "~/org",
-  agenda_files = { "~/org/**/*.org" },
-  default_notes_file = "~/org/refile.org",
-})
+require('todo-comments').setup()
+
+-- Plugin Setup
+local map = vim.keymap.set
+map('n', '<leader>t', ':TodoQuickFix<CR>')
