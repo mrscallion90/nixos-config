@@ -24,6 +24,7 @@
       alias la="eza --icons --git -a"
       alias ll="eza --icons --git -l"
 
+      # Laravel
       fish_add_path --path "/home/user/.config/herd-lite/bin"
 
       function music-dl -a ytlink
