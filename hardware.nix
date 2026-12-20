@@ -16,7 +16,7 @@ in
     ./hardware-configuration.nix
   ];
 
-  boot.kernelPackages = cachy-kernel;
+  boot.kernelPackages = cachy-kernel; # this shit compiles, to change kernel variant, see input above
 
   hardware.cpu.amd.updateMicrocode = true;
 

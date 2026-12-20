@@ -16,7 +16,7 @@ function set_transparent()
   vim.api.nvim_set_hl(0, "LineNr", { bg = "none" })
 end
 
--- vim.cmd("colorscheme vague")
+vim.cmd("colorscheme vague")
 -- vim.cmd("colorscheme oxocarbon")
 -- vim.cmd("colorscheme industry")
 -- vim.cmd("colorscheme mfd-lumon") -- neon blue
@@ -25,7 +25,7 @@ end
 -- vim.cmd("colorscheme mfd-flir-fusion") -- lava
 -- vim.cmd("colorscheme pixel") -- pixel, adapts to terminal theme
 -- vim.cmd("colorscheme retrobox") -- readability
-vim.cmd("colorscheme koehler") -- contrast
+-- vim.cmd("colorscheme koehler") -- contrast
 
 set_transparent()
 
