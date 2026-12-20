@@ -11,9 +11,10 @@
     # themeFile = "Monalisa";
     # themeFile = "Borland"; # Temple OS-ish
     # themeFile = "Cobalt_Neon"; # Green
-    themeFile = "Cyberpunk-Neon"; # Ghostty-ish
+    # themeFile = "Cyberpunk-Neon"; # Ghostty-ish
     # themeFile = "Dark_Pastel"; # Contrast, black and white :)
     # themeFile = "Constant_Perceptual_Luminosity_dark";
+    themeFile = "Aquarium_Light"; # Light theme
 
     settings = {
       font_family = "Iosevka Nerd Font Mono";
