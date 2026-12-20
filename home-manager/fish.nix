@@ -5,8 +5,17 @@
     interactiveShellInit = ''
       set fish_greeting # Disable greeting
 
-      # nixos stuff
-      alias nixos-rebuild-shortcut="doas nixos-rebuild switch -I nixos-config=$HOME/nixos-config/configuration.nix"
+      # nixos stuff (host is derived from the current hostname)
+      function nixos-rebuild-shortcut
+        set -l host (hostname)
+        doas nixos-rebuild switch --flake "$HOME/nixos-config#$host" --show-trace --verbose $argv
+      end
+
+      function nixos-rebuild-shortcut-upgrade
+        nix flake update --flake "$HOME/nixos-config"
+        nixos-rebuild-shortcut --upgrade $argv
+      end
+
       alias nixos-config="$EDITOR $HOME/nixos-config"
       alias nix-search="nix search nixpkgs $argv"
 

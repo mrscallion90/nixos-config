@@ -1,15 +1,9 @@
 [ ] Audio for running commands periodically in systemd services, try to see if you can declare it as configFile instead
-[ ] Maybe Login VM Fix? https://wiki.nixos.org/wiki/NixOS:nixos-rebuild_build-vm#Still_can't_login_after_updating_configuration
 [ ] audio.nix, it works (vibecoded) but either skill issue or code bad since u cant understand it (hunch says theres a simpler way)
-[ ] https://github.com/xddxdd/nix-cachyos-kernel
-[ ] DNS Adblocking - supposedly u can a DNS server locally and point NetworkManager to it on the same laptop, but I tried doing it AdGuard but it didnt work so uhh
-[ ] use disko.nix (so hardware-configuration.nix isnt really needed)
-[ ] setup so theres multiple hosts/ (see adumh00man's video), in case in future where u have multiple machines, but ur just a college student rn so... (u only have a laptop lol)
 [ ] https://youtu.be/8gh4YXi_Cgk - Mass deploy NixOS (in case you need to learn it for work if they ask it, cuz u dont have homelabs rn, just use ur laptop so....)
 [ ] https://github.com/lewis6991/gitsigns.nvim # GitLens
 
 Better Setup ig
-Flake? Import-tree?
 https://www.youtube.com/shorts/cyX8Imfb0Mg # Specializations in NixOS, branched settings into generation (can boot into from bootloader)
 https://youtu.be/WJZgzwB3ziE # NixOS for startups (in case u need it for the j*b)
 https://www.youtube.com/watch?v=buxopFR4VXQ

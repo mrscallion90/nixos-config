@@ -6,6 +6,13 @@
   # Unfree packages
   nixpkgs.config.allowUnfree = true;
 
+  # CachyOS kernel binary cache
+  # https://github.com/xddxdd/nix-cachyos-kernel/blob/master/docs/binary-cache.md
+  nix.settings.substituters = [ "https://cache.lantian.pub/lantian" ];
+  nix.settings.trusted-public-keys = [
+    "lantian:WVGO7vsRMSEN+h7Lp7kv6SAmrkEXgUGbbXm7jMDjBuQ="
+  ];
+
   # nix store optimised during every build
   nix.settings.auto-optimise-store = true;
 
@@ -15,13 +22,6 @@
     dates = "weekly"; # Runs every week
     options = "--delete-older-than 14d"; # Deletes generations older than 14 days
   };
-
-  # Prequisite for "nixos-rebuild build-vm"
-  users.users.nixosvmtest.isNormalUser = true;
-  users.users.nixosvmtest.initialPassword = "test";
-  users.groups.nixosvmtest = {};
-  users.users.nixosvmtest.group = "nixosvmtest";
-
 
   programs.nix-ld = {
     enable = true;

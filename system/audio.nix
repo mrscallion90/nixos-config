@@ -134,57 +134,20 @@
     };
   };
 
-  # Root level
-  systemd.services.noise-suppresion-mic = {
-    # Cursed Ass Microphone in Linux
-    description = "Configure Microphone: Internal Mic Boost set to 0";
-
-    wantedBy = [ "sound.target" ];
-    after = [ "sound.target" ];
-
-    serviceConfig = {
-      Type = "oneshot";
-      ExecStart = pkgs.writeShellScript "service-noise-suppression-mic"
-      ''
-      set -eu
-      # This thing is 3 by default for some reason
-      ${pkgs.alsa-utils}/bin/amixer -c 1 sset 'Internal Mic Boost' "0" 
-      # Set volume Mic to 35% since I cant find why its so boosted so we just counter by lowering it
-      # ${pkgs.pulseaudio}/bin/pactl set-source-volume "alsa_input.pci-0000_04_00.6.analog-stereo" "35%"
-      '';
-      RemainAfterExit = true;
+  # Keep the default microphone source at 35% declaratively instead of
+  # running a user systemd service to call pactl after PipeWire starts.
+  services.pipewire.wireplumber.extraConfig."99-mic-volume" = {
+    "wireplumber.settings" = {
+      "device.routes.default-source-volume" = 0.35;
+      "node.stream.default-capture-volume" = 0.35;
     };
   };
 
-
-  # User level
-  systemd.user.services.configure-microphone-volume = {
-    description = "Configure microphone volume to 35%";
-
-    wantedBy = [ "default.target" ];
-    after = [ "pipewire.service" "pipewire-pulse.service" ];
-
-    serviceConfig = {
-      Type = "oneshot";
-      ExecStart = pkgs.writeShellScript "configure-microphone-volume" ''
-        #!/bin/sh
-        set -eu
-
-        PACTL=${pkgs.pulseaudio}/bin/pactl
-        SOURCE="alsa_input.pci-0000_04_00.6.analog-stereo"
-
-        for i in $(seq 1 20); do
-          if "$PACTL" info >/dev/null 2>&1; then
-            "$PACTL" set-source-volume "$SOURCE" 35%
-            exit 0
-          fi
-          sleep 0.5
-        done
-
-        echo "PipeWire/PulseAudio is unavailable" >&2
-        exit 1
-      '';
-      RemainAfterExit = true;
-    };
-  };
+  # Keep the internal microphone boost at 0 when the sound card appears.
+  # This replaces the old oneshot systemd service with a udev rule config.
+  # If a different host has another card/control name, override this rule
+  # in that host's config.
+  services.udev.extraRules = ''
+    ACTION=="add", SUBSYSTEM=="sound", KERNEL=="controlC1", RUN+="${pkgs.alsa-utils}/bin/amixer -c 1 sset 'Internal Mic Boost' 0"
+  '';
 }

@@ -26,7 +26,7 @@
       colorScheme = "BreezeDark";
 
       # Custom wallpaper
-      wallpaper = "/home/user/nixos-config/home-manager/plasma/wallpaper/ina.png";
+      wallpaper = toString ./wallpaper/ina.png;
     };
 
     # Top panel

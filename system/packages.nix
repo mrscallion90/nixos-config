@@ -8,11 +8,8 @@
     wget links2 toybox
     # Debugging
     helix
-    # Required by services
-    # Service: Configure Microphone
+    # Audio tools (alsa-utils is used by the udev microphone-boost rule)
     alsa-utils pulseaudio
-
-    npins # nix-cachyos-kernel, https://github.com/xddxdd/nix-cachyos-kernel/blob/master/docs/kernel.md
 
     efibootmgr
 

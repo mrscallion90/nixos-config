@@ -1,18 +1,21 @@
 Setup (assumes from base of graphical install of plasma)
 
-[INFO] This just serves to just get started and install this config
+[INFO] This just serves to just get started and install this config.
+See [DOCS.md](./DOCS.md) for full bootstrap, disko, multi-host, DSH, OpenCode, and audio documentation.
 
-And you also need to replace hardware-configuration.nix with the new one
+Disk layout is managed by `disko.nix` (adjust it if your disk isn't `/dev/nvme0n1`,
+or see [DOCS.md](./DOCS.md#bootstrap-a-new-machine) for a fresh disko install).
 
 ``` sh
 git clone https://github.com/mrscallion90/nixos-config . # in home folder or root
-nixos-rebuild --upgrade switch -I ./nixos-config/configuration.nix
+sudo nixos-rebuild switch --flake .#the-greatest-larp-machine-known-to-man
 ```
 
-Afterwards, to edit and rebuild just (run "type" for these aliases if needed)
+Afterwards, to edit and rebuild just (run "type" for these functions if needed)
 ``` sh
 nixos-config # edit nixos-config
-nixos-rebuild-shortcut # "--upgrade" to update packages, "build-vm" to run it in virtual machine
+nixos-rebuild-shortcut # rebuild the system
+nixos-rebuild-shortcut-upgrade # update flake inputs, then rebuild
 ```
 
 Dont forget to commit and push :)
@@ -20,13 +23,13 @@ Dont forget to commit and push :)
 lg # lazygit
 ```
 
-To switch release (Refer: https://nixos.wiki/wiki/Nix_channels)
+To update flake inputs (nixpkgs, home-manager, etc.)
 ```sh
-nix-channel --add https://nixos.org/channels/nixos-26.11 nixos # See "nix-channel --list"
+nix flake update
 ```
 
 
-To clean, run: 
+To clean, run:
 ```sh
 nix-collect-garbage -d
 ```

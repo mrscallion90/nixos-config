@@ -1,21 +1,20 @@
-{ ... }:
+{ inputs, modulesPath, ... }:
 let
-  nixos-hardware = builtins.fetchTarball https://github.com/NixOS/nixos-hardware/archive/master.tar.gz;
-  npins-source = import ./npins/default.nix;
-  cachy-source = import npins-source.nix-cachyos-kernel;
   cachy-kernel =
-    cachy-source.outputs.legacyPackages.x86_64-linux.linuxPackages-cachyos-lts-x86_64-v3; # stability
-    # cachy-source.outputs.legacyPackages.x86_64-linux.linuxPackages-cachyos-eac; # easy anti cheat comapatibility
-    # cachy-source.outputs.legacyPackages.x86_64-linux.linuxPackages-cachyos-lts-v3; # specific for ur cpu architecture
-    # cachy-source.outputs.legacyPackages.x86_64-linux.linuxPackages-cachyos-latest; # latest feature
+    inputs.nix-cachyos-kernel.legacyPackages.x86_64-linux.linuxPackages-cachyos-lts-x86_64-v3; # stability
+    # inputs.nix-cachyos-kernel.legacyPackages.x86_64-linux.linuxPackages-cachyos-eac; # easy anti cheat comapatibility
+    # inputs.nix-cachyos-kernel.legacyPackages.x86_64-linux.linuxPackages-cachyos-lts-v3; # specific for ur cpu architecture
+    # inputs.nix-cachyos-kernel.legacyPackages.x86_64-linux.linuxPackages-cachyos-latest; # latest feature
 in
 {
   imports = [
     # Include the results of the hardware scan.
-    "${nixos-hardware}/lenovo/ideapad/15alc6"
-    ./hardware-configuration.nix
+    "${inputs.nixos-hardware}/lenovo/ideapad/15alc6"
+    (modulesPath + "/installer/scan/not-detected.nix")
   ];
 
+  boot.initrd.availableKernelModules = [ "nvme" "xhci_pci" "ahci" "usbhid" "usb_storage" "sd_mod" "sdhci_pci" ];
+  boot.kernelModules = [ "kvm-amd" ];
   boot.kernelPackages = cachy-kernel; # this shit compiles, to change kernel variant, see input above
 
   hardware.cpu.amd.updateMicrocode = true;

@@ -1,6 +1,6 @@
-{ ... }:
+{ hostName, ... }:
 {
-  networking.hostName = "the-greatest-larp-machine-known-to-man"; # Define your hostname.
+  networking.hostName = hostName;
 
   # Enable networking
   networking.networkmanager = {
@@ -30,5 +30,4 @@
   # networking.firewall.allowedUDPPorts = [ ... ];
   # Or disable the firewall altogether.
   # networking.firewall.enable = false;
-
 }
