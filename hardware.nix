@@ -1,6 +1,13 @@
 { ... }:
 let
   nixos-hardware = builtins.fetchTarball https://github.com/NixOS/nixos-hardware/archive/master.tar.gz;
+  npins-source = import ./npins/default.nix;
+  cachy-source = import npins-source.nix-cachyos-kernel;
+  cachy-kernel =
+    cachy-source.outputs.legacyPackages.x86_64-linux.linuxPackages-cachyos-lts-x86_64-v3; # stability
+    # cachy-source.outputs.legacyPackages.x86_64-linux.linuxPackages-cachyos-eac; # easy anti cheat comapatibility
+    # cachy-source.outputs.legacyPackages.x86_64-linux.linuxPackages-cachyos-lts-v3; # specific for ur cpu architecture
+    # cachy-source.outputs.legacyPackages.x86_64-linux.linuxPackages-cachyos-latest; # latest feature
 in
 {
   imports = [
@@ -8,6 +15,8 @@ in
     "${nixos-hardware}/lenovo/ideapad/15alc6"
     ./hardware-configuration.nix
   ];
+
+  boot.kernelPackages = cachy-kernel;
 
   hardware.cpu.amd.updateMicrocode = true;
 
