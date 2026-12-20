@@ -10,6 +10,6 @@ require("plugin.multicursor-nvim")
 require("plugin.oil")
 require("plugin.telescope")
 require("plugin.blink")
-require("plugin.startup")
+-- require("plugin.startup")
 
 require("plugin.fyp")
