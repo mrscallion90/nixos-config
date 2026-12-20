@@ -63,5 +63,5 @@ in
     '';
   };
 
-    programs.niri.enable = true; # bcs home manager cannot have it ig, i dunno
+    programs.niri.enable = true; # comes with etc files as opposed in just the binary
 }
