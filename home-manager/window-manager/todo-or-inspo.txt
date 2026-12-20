@@ -1,3 +1,8 @@
+FIXME:
+swaybg modules doesnt work
+and ui/aesthetics is really rough and not polished
+so do please polish or steal better configs
+
 Steal waybar theme and swaylock theme
 swaybg too ig
 

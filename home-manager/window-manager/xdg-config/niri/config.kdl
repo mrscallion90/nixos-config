@@ -1,4 +1,4 @@
-// This config is in the KDL format: https://kdl.dev
+// This config is in the KDL format: https://kdl.devconfig.kdl
 // "/-" comments out the following node.
 // Check the wiki for a full description of the configuration:
 // https://niri-wm.github.io/niri/Configuration:-Introduction
@@ -273,7 +273,7 @@ layout {
 // This line starts waybar, a commonly used bar for Wayland compositors.
 spawn-at-startup "waybar"
 spawn-at-startup "vicinae" "server"
-spawn-at-startup "swaybg" "--image" "/home/user/nixos-config/home-manager/plasma/wallpaper/flare.jpg" "--mode" "fill"
+spawn-at-startup "swaybg" "--image" "/home/user/nixos-config/home-manager/plasma/wallpaper/winter-town-mountain.jpg" "--mode" "fill"
 
 // To run a shell command (with variables, pipes, etc.), use spawn-sh-at-startup:
 // spawn-sh-at-startup "qs -c ~/source/qs/MyAwesomeShell"

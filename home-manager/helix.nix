@@ -1,3 +1,5 @@
+# Fallback editor if neovim fails lol
+# maybe add yazi
 { ... }:
 {
   programs.helix = {
