@@ -2,6 +2,10 @@
 [ ] audio.nix, it works (vibecoded) but either skill issue or code bad since u cant understand it (hunch says theres a simpler way)
 [ ] https://youtu.be/8gh4YXi_Cgk - Mass deploy NixOS (in case you need to learn it for work if they ask it, cuz u dont have homelabs rn, just use ur laptop so....)
 [ ] https://github.com/lewis6991/gitsigns.nvim # GitLens
+[ ] Night light for ./home-manager/window-manager/
+
+URGENT: clean ./DOCS.md and ./README.md
+
 
 Better Setup ig
 https://www.youtube.com/shorts/cyX8Imfb0Mg # Specializations in NixOS, branched settings into generation (can boot into from bootloader)
