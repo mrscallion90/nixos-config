@@ -2,8 +2,8 @@
 let
   cachy-kernel =
     inputs.nix-cachyos-kernel.legacyPackages.x86_64-linux.linuxPackages-cachyos-lts-x86_64-v3; # stability
+    # inputs.nix-cachyos-kernel.legacyPackages.x86_64-linux.linuxPackages-cachyos-lts; # stability
     # inputs.nix-cachyos-kernel.legacyPackages.x86_64-linux.linuxPackages-cachyos-eac; # easy anti cheat comapatibility
-    # inputs.nix-cachyos-kernel.legacyPackages.x86_64-linux.linuxPackages-cachyos-lts-v3; # specific for ur cpu architecture
     # inputs.nix-cachyos-kernel.legacyPackages.x86_64-linux.linuxPackages-cachyos-latest; # latest feature
 in
 {
