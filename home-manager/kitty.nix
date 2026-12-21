@@ -23,6 +23,7 @@
 
       dynamic_background_opacity = true;
       background_opacity = "0.85";
+      background_blur = "20";
 
       confirm_os_window_close = 0;
       enable_audio_bell = false;
