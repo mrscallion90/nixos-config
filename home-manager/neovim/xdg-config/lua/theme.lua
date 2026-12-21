@@ -18,7 +18,7 @@ end
 
 -- vim.cmd("colorscheme vague")
 -- vim.cmd("colorscheme oxocarbon")
--- vim.cmd("colorscheme industry")
+vim.cmd("colorscheme industry") -- nice contrast
 -- vim.cmd("colorscheme mfd-lumon") -- neon blue
 -- vim.cmd("colorscheme mfd-stealth") -- eyestrain-friendly green
 -- vim.cmd("colorscheme mfd-blackout") -- pure black
@@ -26,7 +26,7 @@ end
 -- vim.cmd("colorscheme pixel") -- pixel, adapts to terminal theme
 -- vim.cmd("colorscheme retrobox") -- readability
 -- vim.cmd("colorscheme koehler") -- contrast
-vim.cmd("colorscheme morning") -- light theme
+-- vim.cmd("colorscheme morning") -- light theme
 
 set_transparent()
 

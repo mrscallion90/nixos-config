@@ -14,7 +14,8 @@
     # themeFile = "Cyberpunk-Neon"; # Ghostty-ish
     # themeFile = "Dark_Pastel"; # Contrast, black and white :)
     # themeFile = "Constant_Perceptual_Luminosity_dark";
-    themeFile = "Aquarium_Light"; # Light theme
+    # themeFile = "Aquarium_Light"; # Light theme
+    themeFile = "Nord";
 
     settings = {
       font_family = "Iosevka Nerd Font Mono";
