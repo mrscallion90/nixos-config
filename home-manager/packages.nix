@@ -12,6 +12,7 @@
 
     # Streaming/Recording
     obs-studio # Might have to create a module for this guy for settings tho
+    kdePackages.kdenlive
 
     # CLI Stuff
     fastfetch btop # flex/larp purposes (very important and necessary)
@@ -52,7 +53,6 @@
     # laravel
 
     alacritty # fallback terminal for niri
-
 
     # Gaming
     lutris protonplus # sailing the seas
