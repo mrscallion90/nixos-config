@@ -1,38 +1,5 @@
 # Documentation
 
-## Repository layout
-
-```
-.
-├── flake.nix                  # Inputs, host discovery, nixosConfigurations
-├── disko.nix                  # Reusable GPT + EFI + ext4 disk layout
-├── configuration.nix          # Shared NixOS modules (auto-imports ./system)
-├── hosts/
-│   └── <hostname>/
-│       ├── default.nix        # Host imports, disko invocation, stateVersion
-│       └── hardware.nix       # Machine-specific hardware configuration
-├── system/                    # Shared NixOS modules, auto-imported by import-tree
-└── home-manager/
-    ├── default.nix            # NixOS wiring; auto-imports the Home Manager modules
-    ├── deepseek-harness.nix   # DSH profiles and plugins via dsh-nix
-    ├── plasma/default.nix     # Plasma configuration
-    ├── window-manager/default.nix
-    └── ...                    # One Home Manager module per program/topic
-```
-
-Module discovery uses [import-tree](https://github.com/denful/import-tree):
-
-- `flake.nix` discovers every `hosts/*/default.nix`; the directory name becomes
-  the flake attribute and `networking.hostName`.
-- `configuration.nix` auto-imports all `.nix` files under `system/`.
-- `home-manager/default.nix` wires Home Manager into NixOS and uses
-  import-tree to auto-import all `.nix` files under `home-manager/`, except
-  itself and files prefixed with `_` (such as the disabled
-  `window-manager/_night-light.nix`).
-
-Files whose names begin with `_` are ignored by import-tree, which is useful
-for scratch, disabled, or shared helper files that are not NixOS/HM modules.
-
 ## Bootstrap a new machine
 
 ### Option A: fresh install with disko (wipes the target disk)
@@ -73,27 +40,6 @@ sudo nixos-rebuild switch --flake .#the-greatest-larp-machine-known-to-man
 
 If the target disk is not `/dev/nvme0n1`, adjust the `device` (and partition
 UUIDs) in the host's `default.nix`.
-
-## Multi-host configuration
-
-Each host directory owns only machine-specific details:
-
-```nix
-# hosts/my-laptop/default.nix
-{ ... }:
-{
-  imports = [
-    ./hardware.nix
-    (import ../../disko.nix {
-      device = "/dev/nvme0n1";
-      efiUuid = "...";
-      rootUuid = "...";
-    })
-  ];
-
-  system.stateVersion = "26.11";
-}
-```
 
 ### Adding a host
 
